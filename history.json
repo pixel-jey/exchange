@@ -2083,5 +2083,15 @@
         "USD_MYR": 4.18,
         "USD_SGD": 1.3,
         "USD_IDR": 18430.0
+    },
+    "2026-12-19": {
+        "update_time": "03:32:52",
+        "USD_THB": 34.08,
+        "USD_CNY": 6.71,
+        "USD_PHP": 64.17,
+        "USD_VND": 26117.5,
+        "USD_MYR": 4.18,
+        "USD_SGD": 1.3,
+        "USD_IDR": 18430.0
     }
 }
